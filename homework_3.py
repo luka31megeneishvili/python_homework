@@ -1,0 +1,34 @@
+# Task 1
+
+sentence = "Python is an interesting programming language"
+
+print(len(sentence))
+print(sentence[:10])
+print(sentence[-10:])
+
+sentence = sentence.replace("interesting", "powerful")
+
+print(sentence)
+print(sentence.upper())
+print(sentence.lower())
+
+
+# Task 2
+
+name = input("Enter your name: ")
+surname = input("Enter your surname: ")
+age = input("Enter your age: ")
+city = input("Enter your city: ")
+favorite_language = input("Enter your favorite programming language: ")
+hobby = input("Enter your hobby: ")
+
+print()
+print("========== MY PROFILE ==========")
+print()
+print(f"Name: {name} {surname}")
+print(f"Age: {age}")
+print(f"City: {city}")
+print(f"Favorite programming language: {favorite_language}")
+print(f"Hobby: {hobby}")
+print()
+print("================================")
